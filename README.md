@@ -55,11 +55,13 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 10 | Nov 22, 2026 | Multi-Store Retail Demand Prediction | Retail Supply Chain & Inventory | Ridge, LightGBM, Lag Features, SHAP | WAPE: 3.91%, MAE: $40.6k, R²: 0.9881 | [`./day-10-retail-demand-prediction`](./day-10-retail-demand-prediction) | ✅ Completed |
 | 11 | Nov 23, 2026 | Bank Term Deposit Marketing Propensity | Banking Telemarketing & Leakage Prevention | Logistic Regression, LightGBM, SHAP | PR-AUC: 0.4768, ROC-AUC: 0.8092, Top-20% Capture: 66.70% | [`./day-11-bank-marketing-propensity`](./day-11-bank-marketing-propensity) | ✅ Completed |
 | 12 | Nov 24, 2026 | Medical Insurance Cost Prediction | InsurTech & Actuarial Pricing | Ridge + Interactions, XGBoost, SHAP | CV RMSE: $4,636, Test RMSE: $3,347, R²: 0.9223 | [`./day-12-medical-insurance-cost`](./day-12-medical-insurance-cost) | ✅ Completed |
+| 13 | Nov 25, 2026 | Employee Attrition & Talent Retention | People Analytics & HR Tech | L2 Logistic Regression, XGBoost, SHAP | CV ROC-AUC, PR-AUC, F1-Score | [`./day-13-employee-attrition`](./day-13-employee-attrition) | ✅ Completed |
 | 14 | Nov 26, 2026 | Online Shopper Purchase Intention | E-Commerce Clickstream Conversion | Logistic Regression, LightGBM, SHAP | PR-AUC: 0.7407, ROC-AUC: 0.9308, F1: 0.70 | [`./day-14-online-shopper-intention`](./day-14-online-shopper-intention) | ✅ Completed |
 | 15 | Nov 27, 2026 | CRM Inbound Lead Scoring Engine | EdTech & Sales Funnel Prioritization | Logistic Regression, LightGBM, SHAP | ROC-AUC: 0.8997, PR-AUC: 0.8550, Top-30% Conv: 83.21% | [`./day-15-lead-scoring`](./day-15-lead-scoring) | ✅ Completed |
 | 16 | Nov 28, 2026 | Used Car Dynamic Valuation Engine | Automotive ReCommerce & Pricing | Log-Target Ridge, LightGBM, SHAP | MAE: ₹75.4k, MAPE: 16.70%, R²: 0.9257 | [`./day-16-used-car-valuation`](./day-16-used-car-valuation) | ✅ Completed |
 | 17 | Nov 29, 2026 | Urban Bike-Sharing Hourly Demand | Smart City Mobility & Rebalancing | Log-Target Ridge, LightGBM (Segmented), SHAP | RMSLE: 0.3980, MAE: 54.62/hr, R²: 0.8597 | [`./day-17-bike-sharing-demand`](./day-17-bike-sharing-demand) | ✅ Completed |
-| 18–20 | Nov 30 – Dec 02, 2026 | *Upcoming — 1 new real-world project added daily* | Business Classification & Regression | Ensemble & Interpretable ML | Case-Specific | - | ⏳ Planned |
+| 18 | Nov 30, 2026 | Industrial Predictive Maintenance | Smart Manufacturing & IoT Sensors | Logistic Regression, LightGBM (Physics-Informed), SHAP | PR-AUC: 0.8993, F1: 0.90, FP: 0 | [`./day-18-predictive-maintenance`](./day-18-predictive-maintenance) | ✅ Completed |
+| 19–20 | Dec 01 – Dec 02, 2026 | *Upcoming — 1 new real-world project added daily* | Business Classification & Regression | Ensemble & Interpretable ML | Case-Specific | - | ⏳ Planned |
 
 ### Phase 2: Unsupervised Learning & Recommender Systems (Days 21–40)
 
