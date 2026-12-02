@@ -62,7 +62,7 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 17 | Nov 29, 2026 | Urban Bike-Sharing Hourly Demand | Smart City Mobility & Rebalancing | Log-Target Ridge, LightGBM (Segmented), SHAP | RMSLE: 0.3980, MAE: 54.62/hr, R²: 0.8597 | [`./day-17-bike-sharing-demand`](./day-17-bike-sharing-demand) | ✅ Completed |
 | 18 | Nov 30, 2026 | Industrial Predictive Maintenance | Smart Manufacturing & IoT Sensors | Logistic Regression, LightGBM (Physics-Informed), SHAP | PR-AUC: 0.8993, F1: 0.90, FP: 0 | [`./day-18-predictive-maintenance`](./day-18-predictive-maintenance) | ✅ Completed |
 | 19 | Dec 01, 2026 | E-Commerce Shipping SLA Risk | Supply Chain & Fulfillment SLA | Logistic Regression, LightGBM, SHAP | ROC-AUC: 0.7470, PR-AUC: 0.8551, Reg-Order Audit | [`./day-19-ecommerce-shipping-sla`](./day-19-ecommerce-shipping-sla) | ✅ Completed |
-| 20 | Dec 02, 2026 | *Upcoming — Phase 1 Finale* | Business Classification & Regression | Ensemble & Interpretable ML | Case-Specific | - | ⏳ Planned |
+| 20 | Dec 02, 2026 | Multi-Class Credit Score Classification | FinTech Bureau & Tier Underwriting | Multinomial LR, LightGBM, SHAP | Macro F1: 0.6695, LogLoss: 0.6781 (Zero-Leakage GroupSplit) | [`./day-20-multiclass-credit-scoring`](./day-20-multiclass-credit-scoring) | ✅ Completed |
 
 ### Phase 2: Unsupervised Learning & Recommender Systems (Days 21–40)
 
