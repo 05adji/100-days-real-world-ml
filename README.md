@@ -68,7 +68,7 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 
 | Day | Date | Project Title | Business Use Case & Domain | Core Algorithms / Models | Key Metrics | Project Directory | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 21 | Dec 03, 2026 | E-Commerce Customer Segmentation | Personalized Lifecycle Marketing (RFM) | K-Means, Hierarchical Clustering, UMAP | Silhouette Score | `./day-21-customer-segmentation` | ⏳ Planned |
+| 21 | Dec 03, 2026 | E-Commerce Customer Segmentation | Personalized Lifecycle Marketing (RFM) | K-Means, Agglomerative, DBSCAN, PCA | Silhouette: 0.3367, Top 2.47% Whales = 35.2% Rev | [`./day-21-customer-segmentation`](./day-21-customer-segmentation) | ✅ Completed |
 | 22 | Dec 04, 2026 | Industrial Sensor Anomaly Detection | Manufacturing Predictive Maintenance | Isolation Forest, Autoencoder | Precision@K, F1 | `./day-22-sensor-anomaly-detection` | ⏳ Planned |
 | 23 | Dec 05, 2026 | Retail Market Basket Analysis | Cross-Selling & Product Bundling | Apriori, FP-Growth | Lift, Confidence | `./day-23-market-basket-analysis` | ⏳ Planned |
 | 24–40 | Dec 06–22, 2026 | *Upcoming — 1 new real-world project added daily* | Clustering & Personalization Engines | Matrix Factorization, Two-Tower, Graph | MAP@K, NDCG@K | - | ⏳ Planned |
