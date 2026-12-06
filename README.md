@@ -71,7 +71,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 21 | Dec 03, 2026 | E-Commerce Customer Segmentation | Personalized Lifecycle Marketing (RFM) | K-Means, Agglomerative, DBSCAN, PCA | Silhouette: 0.3367, Top 2.47% Whales = 35.2% Rev | [`./day-21-customer-segmentation`](./day-21-customer-segmentation) | ✅ Completed |
 | 22 | Dec 04, 2026 | Industrial Sensor Anomaly Detection | Manufacturing Predictive Maintenance | Isolation Forest, PCA Reconstruction | PR-AUC: 0.9085, ROC-AUC: 0.9947, 3/3 BROKEN Caught | [`./day-22-sensor-anomaly-detection`](./day-22-sensor-anomaly-detection) | ✅ Completed |
 | 23 | Dec 05, 2026 | Retail Market Basket Analysis | Cross-Selling & Product Bundling | Apriori, FP-Growth, Association Rules | Max Lift: 2.18, 2.97x FP-Growth Speedup | [`./day-23-market-basket-analysis`](./day-23-market-basket-analysis) | ✅ Completed |
-| 24–40 | Dec 06–22, 2026 | *Upcoming — 1 new real-world project added daily* | Clustering & Personalization Engines | Matrix Factorization, Two-Tower, Graph | MAP@K, NDCG@K | - | ⏳ Planned |
+| 24 | Dec 06, 2026 | Collaborative Filtering Movie Recommender | Streaming Personalization & Ranking | TruncatedSVD ($k=25$), Item-Based Cosine CF | NDCG@10: 0.0956 (+21.9% vs Pop), RMSE: 0.8947 | [`./day-24-movie-recommender-cf`](./day-24-movie-recommender-cf) | ✅ Completed |
+| 25–40 | Dec 07–22, 2026 | *Upcoming — 1 new real-world project added daily* | Clustering & Personalization Engines | Matrix Factorization, Two-Tower, Graph | MAP@K, NDCG@K | - | ⏳ Planned |
 
 ### Phase 3: Time Series Forecasting & Sequential Data (Days 41–60)
 
