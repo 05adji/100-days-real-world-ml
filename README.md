@@ -74,7 +74,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 24 | Dec 06, 2026 | Collaborative Filtering Movie Recommender | Streaming Personalization & Ranking | TruncatedSVD ($k=25$), Item-Based Cosine CF | NDCG@10: 0.0956 (+21.9% vs Pop), RMSE: 0.8947 | [`./day-24-movie-recommender-cf`](./day-24-movie-recommender-cf) | ✅ Completed |
 | 25 | Dec 07, 2026 | Content-Based Movie Recommender | Cold-Start Catalog Personalization | TF-IDF, Cosine Similarity, IMDB WR | Genre Jaccard@10: 0.6209 (+2.4x), Coverage: 40.7% | [`./day-25-content-based-recommender`](./day-25-content-based-recommender) | ✅ Completed |
 | 26 | Dec 08, 2026 | High-Dim Sensor Manifold Learning | Wearable Telemetry Compression (561D) | PCA (65 PCs), t-SNE, UMAP, K-Means | UMAP Sil: 0.4985, NMI: 0.6475, t-SNE ARI: 0.5532 | [`./day-26-dimensionality-reduction-har`](./day-26-dimensionality-reduction-har) | ✅ Completed |
-| 27–40 | Dec 09–22, 2026 | *Upcoming — 1 new real-world project added daily* | Clustering & Personalization Engines | Matrix Factorization, Two-Tower, Graph | MAP@K, NDCG@K | - | ⏳ Planned |
+| 27 | Dec 09, 2026 | Unsupervised Network Intrusion & Bot Traffic Detection | [day-27-network-intrusion-detection](./day-27-network-intrusion-detection) | Completed |
+| 28–40 | Dec 10–22, 2026 | Phase 2 Upcoming Projects | — | Upcoming |
 
 ### Phase 3: Time Series Forecasting & Sequential Data (Days 41–60)
 
