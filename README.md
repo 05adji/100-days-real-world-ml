@@ -77,7 +77,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 27 | Dec 09, 2026 | Unsupervised Network Intrusion & Bot Detection | Cybersecurity & Zero-Day SOC Monitoring | Isolation Forest, PCA Reconstruction, LOF | PR-AUC: 0.9923, ROC-AUC: 0.9828, F1: 0.9349, TCP Recall: 95.8% | [`./day-27-network-intrusion-detection`](./day-27-network-intrusion-detection) | ✅ Completed |
 | 28 | Dec 10, 2026 | Music Audio Clustering & Mood Recommender | Streaming Personalization & Playlist Curation | K-Means ($k=7$), GMM, Audio Cosine Hybrid | Sil: 0.1730, Hybrid Pop@5: 68.6 (+125%), Sim@5: 0.9333 | [`./day-28-spotify-audio-clustering`](./day-28-spotify-audio-clustering) | ✅ Completed |
 | 29 | Dec 11, 2026 | S&P 500 Stock Co-Movement Clustering | Quantitative Finance & Portfolio Diversification | PCA (80% Var), K-Means ($k=6$), Ward Dendrogram | Sil: 0.0694, 477 Stocks, Div Sharpe: 1.55 vs Naive: 2.50 | [`./day-29-sp500-stock-clustering`](./day-29-sp500-stock-clustering) | ✅ Completed |
-| 30–40 | Dec 12–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
+| 30 | Dec 12, 2026 | Credit Card Holder Behavioral Segmentation | FinTech & Banking CRM | PCA (85% Var), K-Means ($k=3$), GMM, LightGBM+SHAP | Sil: 0.2575, Surrogate F1: 0.9715, Top Driver: CashAdv Share | [`./day-30-credit-card-segmentation`](./day-30-credit-card-segmentation) | ✅ Completed |
+| 31–40 | Dec 13–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
 
 ### Phase 3: Time Series Forecasting & Sequential Data (Days 41–60)
 
