@@ -82,7 +82,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 32 | Dec 14, 2026 | NYC Ride-Hailing Geospatial Hotspot Discovery | Mobility & Dispatch Optimization | Haversine DBSCAN, k-Dist Elbow, K-Means | 11 Hubs (JFK/LGA/EWR/Manhattan), DBI: 0.5410, 4.87% Noise | [`./day-32-nyc-uber-hotspot-clustering`](./day-32-nyc-uber-hotspot-clustering) | ✅ Completed |
 | 33 | Dec 15, 2026 | Hybrid Book Recommendation System | E-Commerce & Digital Publishing | Sparse Item-CF, TF-IDF Content, Hybrid Blend ($\alpha=0.5$) | NDCG@10: 0.0656 (4.82x vs Pop), HitRate@10: 11.40% | [`./day-33-book-recommender-hybrid`](./day-33-book-recommender-hybrid) | ✅ Completed |
 | 34 | Dec 16, 2026 | Unsupervised Social Bot & Spammer Detection | Trust & Safety / Social Media | PCA Recon, Isolation Forest, One-Class SVM | PR-AUC: 0.9232, Iso F1: 0.8376 (0% Bot Labels vs RF 0.9355) | [`./day-34-social-bot-anomaly-detection`](./day-34-social-bot-anomaly-detection) | ✅ Completed |
-| 35–40 | Dec 17–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
+| 35 | Dec 17, 2026 | Global Socio-Economic Country Clustering | Humanitarian Aid & Public Policy | PCA (88.1% Var), K-Means ($k=3$), Ward, GMM | Sil: 0.3991 (+40.9% vs Raw), DBI: 0.8660, 49 High-Need | [`./day-35-country-aid-clustering`](./day-35-country-aid-clustering) | ✅ Completed |
+| 36–40 | Dec 18–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
 
 | Day | Date | Project Title | Business Use Case & Domain | Core Algorithms / Models | Key Metrics | Project Directory | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
