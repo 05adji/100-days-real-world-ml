@@ -85,7 +85,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 35 | Dec 17, 2026 | Global Socio-Economic Country Clustering | Humanitarian Aid & Public Policy | PCA (88.1% Var), K-Means ($k=3$), Ward, GMM | Sil: 0.3991 (+40.9% vs Raw), DBI: 0.8660, 49 High-Need | [`./day-35-country-aid-clustering`](./day-35-country-aid-clustering) | ✅ Completed |
 | 36 | Dec 18, 2026 | Retail Market Basket Analysis | Retail & Merchandising | FP-Growth, Apriori, Association Rules | Max Lift: 2.1829, FP-Growth 3.52x Faster, 142 Rules | [`./day-36-grocery-market-basket`](./day-36-grocery-market-basket) | ✅ Completed |
 | 37 | Dec 19, 2026 | Movie Recommender System (Collaborative Filtering) | Media & Streaming | Bias Model, Item-kNN, TruncatedSVD ($k=20$) | kNN RMSE: 0.9031, SVD: 0.9064 (-15.5% vs Mean) | [`./day-37-movie-collaborative-filtering`](./day-37-movie-collaborative-filtering) | ✅ Completed |
-| 38–40 | Dec 19–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned | :--- | :--- | :--- | :--- |
+| 38 | Dec 20, 2026 | Industrial Sensor Anomaly Detection | Manufacturing & PdM | Isolation Forest, One-Class SVM, PCA-AE, LOF | PR-AUC: 0.3192 (+118% Physics), ROC: 0.8859, PWF Rec: 84.2% | [`./day-38-industrial-sensor-anomaly`](./day-38-industrial-sensor-anomaly) | ✅ Completed |
+| 39–40 | Dec 21–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
 
 | Day | Date | Project Title | Business Use Case & Domain | Core Algorithms / Models | Key Metrics | Project Directory | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
