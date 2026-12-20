@@ -84,7 +84,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | 34 | Dec 16, 2026 | Unsupervised Social Bot & Spammer Detection | Trust & Safety / Social Media | PCA Recon, Isolation Forest, One-Class SVM | PR-AUC: 0.9232, Iso F1: 0.8376 (0% Bot Labels vs RF 0.9355) | [`./day-34-social-bot-anomaly-detection`](./day-34-social-bot-anomaly-detection) | ✅ Completed |
 | 35 | Dec 17, 2026 | Global Socio-Economic Country Clustering | Humanitarian Aid & Public Policy | PCA (88.1% Var), K-Means ($k=3$), Ward, GMM | Sil: 0.3991 (+40.9% vs Raw), DBI: 0.8660, 49 High-Need | [`./day-35-country-aid-clustering`](./day-35-country-aid-clustering) | ✅ Completed |
 | 36 | Dec 18, 2026 | Retail Market Basket Analysis | Retail & Merchandising | FP-Growth, Apriori, Association Rules | Max Lift: 2.1829, FP-Growth 3.52x Faster, 142 Rules | [`./day-36-grocery-market-basket`](./day-36-grocery-market-basket) | ✅ Completed |
-| 37–40 | Dec 19–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned |
+| 37 | Dec 19, 2026 | Movie Recommender System (Collaborative Filtering) | Media & Streaming | Bias Model, Item-kNN, TruncatedSVD ($k=20$) | kNN RMSE: 0.9031, SVD: 0.9064 (-15.5% vs Mean) | [`./day-37-movie-collaborative-filtering`](./day-37-movie-collaborative-filtering) | ✅ Completed |
+| 38–40 | Dec 19–22, 2026 | *Upcoming — 1 new real-world project added daily* | Unsupervised Learning & Recommender Systems | Clustering, Anomaly Detection, RecSys | Silhouette, PR-AUC, NDCG | - | ⏳ Planned | :--- | :--- | :--- | :--- |
 
 | Day | Date | Project Title | Business Use Case & Domain | Core Algorithms / Models | Key Metrics | Project Directory | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
