@@ -91,7 +91,7 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 
 | Day | Date | Project Title | Business Use Case & Domain | Core Algorithms / Models | Key Metrics | Project Directory | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 41 | Dec 23, 2026 | Multi-Store Retail Demand Forecasting | Inventory & Supply Planning | SARIMAX, Prophet, LightGBM Lag | WAPE, RMSE | `./day-41-retail-demand-forecasting` | ⏳ Planned |
+| 41 | 2026-12-23 | Daily Electricity Load Forecasting (PJM East) | Energy / Grid Load Forecasting & Peak-Load Residual Audit | Seasonal Naive, Persistence, Holt-Winters, LightGBM + SHAP | MAE: 1,518.5 MW, RMSE: 1,977.8 MW (-54.4% vs Naive), MAPE: 4.82%, Bias: -7.9 MW | [`./day-41-daily-electricity-load-forecasting`](./day-41-daily-electricity-load-forecasting) | ✅ Completed ||
 | 42 | Dec 24, 2026 | Hourly Power Grid Load Forecasting | Energy Distribution Management | XGBoost Time Series, LSTM | MAPE, MAE | `./day-42-energy-load-forecasting` | ⏳ Planned |
 | 43–60 | Dec 25, 2026 – Jan 11, 2027 | *Upcoming — 1 new real-world project added daily* | Sequential Modeling & Forecasting | Prophet, N-BEATS, Temporal Fusion | MASE, sMAPE | - | ⏳ Planned |
 
