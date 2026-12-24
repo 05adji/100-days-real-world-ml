@@ -93,7 +93,8 @@ Welcome to the **100 Days of Real-World Machine Learning Projects** portfolio re
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 41 | 2026-12-23 | Daily Electricity Load Forecasting (PJM East) | Energy / Grid Load Forecasting & Peak-Load Residual Audit | Seasonal Naive, Persistence, Holt-Winters, LightGBM + SHAP | MAE: 1,518.5 MW, RMSE: 1,977.8 MW (-54.4% vs Naive), MAPE: 4.82%, Bias: -7.9 MW | [`./day-41-daily-electricity-load-forecasting`](./day-41-daily-electricity-load-forecasting) | ✅ Completed ||
 | 42 | 2026-12-24 | Rossmann Multi-Store Sales Forecasting (1,115 Stores) | Retail / Multi-Store 6-Week Demand Forecasting & Promo Lift | Global LightGBM (`log1p`), Store Median Baseline, SHAP | RMSPE: 12.26% (Median Store: 10.48%), MAE: €591.5 (-22.2%), RMSE: €867.3 (-24.0%) | [`./day-42-rossmann-multi-store-sales-forecasting`](./day-42-rossmann-multi-store-sales-forecasting) | ✅ Completed |
-| 43–60 | Dec 25, 2026 – Jan 11, 2027 | *Upcoming — 1 new real-world project added daily* | Sequential Modeling & Forecasting | Prophet, N-BEATS, Temporal Fusion | MASE, sMAPE | - | ⏳ Planned |
+| 43 | 2026-12-25 | Multivariate Air Quality (PM2.5) Forecasting & Smog Early Warning | Environmental / 6h-Ahead Multivariate Time Series & Alerting | Persistence, Univariate vs. Multivariate LightGBM, SHAP | 6h RMSE: 54.16 (-11.4% vs Pers), MAE: 34.06, Alert F1: 67.9% (Prec 82.8%) | [`./day-43-beijing-air-quality-forecasting`](./day-43-beijing-air-quality-forecasting) | ✅ Completed |
+| 44–60 | Dec 25, 2026 – Jan 11, 2027 | *Upcoming — 1 new real-world project added daily* | Sequential Modeling & Forecasting | Prophet, N-BEATS, Temporal Fusion | MASE, sMAPE | - | ⏳ Planned |
 
 ### Phase 4: Natural Language Processing (NLP) (Days 61–75)
 
